@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PitchLab · Code signing policy and privacy policy</title>
+<meta name="description" content="Code signing policy, team roles and privacy policy of PitchLab, an offline educational application by Olena Chepurna.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" type="image/svg+xml" href="../assets/pitchlab.svg">
+<style>
+:root{--ink:#172342;--navy:#192448;--green:#c7f390;--violet:#ad98ff;--muted:#56607a;--line:#e3e6ef;--bg:#f5f6fa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:#4b3fc0}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+header.top{background:white;border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;min-height:64px;gap:16px;flex-wrap:wrap}
+.name{font-weight:700;font-size:19px;color:var(--ink);text-decoration:none}
+nav a{color:var(--ink);text-decoration:none;margin-left:22px;font-weight:600;font-size:15px}
+nav a:hover{color:#4b3fc0}
+.hero{background:var(--navy);color:white;border-radius:24px;margin:36px 0 12px;padding:56px 48px;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(34px,5vw,54px);line-height:1.08;margin:0 0 18px;letter-spacing:-.5px}
+.hero p{max-width:640px;margin:0 0 10px;color:#dde3f4}
+.hero .role{color:var(--green);font-weight:600}
+.waves{position:absolute;right:0;top:0;height:100%;width:38%;opacity:.9;pointer-events:none}
+.hero p,.hero h1{max-width:58%}
+.hero>*:not(.waves):not(.portrait){position:relative}
+section{padding:40px 0 8px}
+h2{font-size:28px;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{background:white;border:1px solid var(--line);border-radius:20px;padding:28px}
+.card h3{margin:0 0 8px;font-size:20px}
+.card p{margin:0 0 12px;color:var(--muted)}
+.tag{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4b3fc0;margin-bottom:10px}
+.project{margin-top:18px;display:grid;grid-template-columns:96px 1fr;gap:24px;align-items:start}
+.project img{width:96px;height:96px;border-radius:22px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-block;padding:11px 18px;border-radius:12px;font-weight:700;font-size:15px;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:white}
+.btn.primary{background:var(--green);border-color:var(--green);color:var(--navy)}
+.btn[aria-disabled=true]{color:#8a92a8;background:#f0f1f5;cursor:default}
+ul.plain{list-style:none;padding:0;margin:0}
+ul.plain li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+ul.plain li:last-child{border-bottom:0}
+ul.plain span{color:var(--muted)}
+.lead{font-size:20px;max-width:760px;margin:0 0 22px}
+.chips{list-style:none;padding:0;margin:20px 0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{background:#ece8ff;color:#3d3296;border-radius:999px;padding:5px 14px;font-size:14px;font-weight:600}
+.found{border-left:6px solid var(--violet);margin-bottom:8px}
+h3.sub{font-size:20px;margin:28px 0 12px}
+ul.works li{display:grid;grid-template-columns:1fr auto;align-items:start}
+ul.works .w{color:var(--ink)}
+footer{color:var(--muted);font-size:14px;padding:40px 0 48px}
+@media (max-width:860px){.waves{display:none}.hero p,.hero h1{max-width:none}}
+@media (max-width:640px){.hero{padding:40px 26px}.project{grid-template-columns:1fr}nav{display:flex;flex-wrap:wrap;gap:4px 16px}nav a{margin:0}}
+.lang{margin-left:26px;padding:4px 10px;border:1px solid var(--line);border-radius:8px;font-size:14px}
+.lang b{color:#4b3fc0}
+.meta{font-size:14px;color:var(--muted)}
+.hero.banner{padding:0;background:#fbf3e4;color:var(--ink)}
+.hero.banner .pic{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.hero.banner .htext{padding:26px 40px 34px}
+.hero.banner .htext h1{font-size:clamp(30px,4vw,46px);margin:0 0 10px;max-width:none;color:#1b1d2a}.hero.banner .htext p{max-width:760px;margin:0 0 6px;color:#3a3a46}.hero.banner .htext .role{color:#9a6512;font-weight:600}
+@media (max-width:640px){.hero.banner .htext{padding:20px 22px 26px}}
+.mobile-only{display:none}
+.portrait{position:absolute;left:48px;top:50%;transform:translateY(-50%);width:200px;height:auto;border-radius:22px;border:4px solid rgba(255,255,255,.18);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+ul.works li.grp{display:block;border:0;padding:16px 0 2px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4b3fc0}
+ul.works li.grp:first-child{padding-top:0}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="name" href="../">Olena Chepurna</a>
+<nav aria-label="Sections"><a href="#signing">Code signing</a><a href="#privacy">Privacy</a><a href="#uk">Українською</a></nav>
+</div></header>
+<main class="wrap">
+
+<section id="signing" aria-labelledby="signing-h">
+<h2 id="signing-h">PitchLab · Code signing policy</h2>
+<div class="card">
+<p><b>Free code signing provided by <a href="https://signpath.io">SignPath.io</a>, certificate by <a href="https://signpath.org">SignPath Foundation</a>.</b></p>
+<p class="meta">Status: the application to SignPath Foundation is in preparation. Until it is approved, the Windows build of PitchLab 1.0.0 is published unsigned; its SHA-256 checksum is listed in the release.</p>
+<p>Only Windows executables of PitchLab built from the public repository <a href="https://github.com/OlenaChepurna/PitchLab">github.com/OlenaChepurna/PitchLab</a> by its GitHub Actions workflow (<code>.github/workflows/build.yml</code>) are signed. No third-party binaries are signed. Every signing request is approved manually.</p>
+<h3>Team roles</h3>
+<ul class="plain">
+<li><span>Committers and reviewers</span><span><a href="https://github.com/OlenaChepurna">Olena Chepurna</a></span></li>
+<li><span>Approvers</span><span><a href="https://github.com/OlenaChepurna">Olena Chepurna</a></span></li>
+</ul>
+<p class="meta">All team members use multi-factor authentication for GitHub and SignPath.</p>
+</div>
+</section>
+
+<section id="privacy" aria-labelledby="privacy-h">
+<h2 id="privacy-h">Privacy policy</h2>
+<div class="card">
+<p>This program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it.</p>
+<ul>
+<li>PitchLab has no accounts, telemetry, analytics or advertising and makes no network requests of its own.</li>
+<li>Answers, self-assessments and progress are stored only on the user’s device (browser storage of the app). In the “Спільний комп’ютер” (shared computer) mode they are kept only for the current session. The user can delete everything with the button “Завершити курс і очистити дані” (finish the course and clear data).</li>
+<li>Links to external sources in the course open in the web browser only when the user clicks them.</li>
+</ul>
+<h3>System changes and removal (Windows)</h3>
+<p>PitchLab is not installed and changes no system settings. On launch it opens the course in Microsoft Edge as a separate app window and keeps its files only in <code>%LOCALAPPDATA%\PitchLabF5</code> (a copy of the course page, a separate browser profile and a short diagnostic log without personal data). To remove PitchLab, delete the EXE file and the folder <code>%LOCALAPPDATA%\PitchLabF5</code>.</p>
+<p class="meta">Contact: <a href="mailto:chepurna@onua.edu.ua">chepurna@onua.edu.ua</a></p>
+</div>
+</section>
+
+<section id="uk" lang="uk" aria-labelledby="uk-h">
+<h2 id="uk-h">Українською</h2>
+<div class="card">
+<h3>Політика підпису коду</h3>
+<p>Безкоштовний підпис коду надає SignPath.io, сертифікат видає SignPath Foundation. Заявка готується; доки її не схвалено, Windows-версія PitchLab 1.0.0 публікується без підпису, її контрольна сума SHA-256 наведена в релізі. Підписуються лише EXE-файли PitchLab, зібрані автоматично з публічного репозиторію, кожен підпис схвалюється вручну. Автор, рецензент і той, хто схвалює підпис: Олена Чепурна.</p>
+<h3>Політика конфіденційності</h3>
+<p>PitchLab не передає жодних даних в інтернет: немає облікових записів, телеметрії, аналітики чи реклами. Відповіді й прогрес зберігаються лише на пристрої користувача і видаляються кнопкою «Завершити курс і очистити дані». Зовнішні джерела відкриваються в браузері тільки після натискання на посилання.</p>
+<h3>Зміни в системі та видалення</h3>
+<p>Програма не встановлюється і не змінює налаштувань Windows. Свої файли вона тримає лише в папці <code>%LOCALAPPDATA%\PitchLabF5</code>. Щоб видалити PitchLab, достатньо видалити EXE-файл і цю папку.</p>
+</div>
+</section>
+</main>
+<footer class="wrap">© 2026 Olena Chepurna. PitchLab content: CC BY 4.0; code: MIT License.</footer>
+</body>
+</html>
