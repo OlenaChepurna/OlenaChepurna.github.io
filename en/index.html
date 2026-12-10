@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Olena Chepurna</title>
+<meta name="description" content="Olena Chepurna, PhD in Mathematics, Candidate of Physical and Mathematical Sciences, MSc in Psychology, Associate Professor at the Department of Artificial Intelligence and Mathematical Modeling, National University “Odesa Law Academy”. Statistics and modeling, presentation and pitch training, PitchLab.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" type="image/svg+xml" href="../assets/pitchlab.svg">
+<link rel="alternate" hreflang="uk" href=".././">
+<link rel="alternate" hreflang="en" href="./">
+<style>
+:root{--ink:#172342;--navy:#192448;--green:#c7f390;--violet:#ad98ff;--muted:#56607a;--line:#e3e6ef;--bg:#f5f6fa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:#4b3fc0}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+header.top{background:white;border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;min-height:64px;gap:16px;flex-wrap:wrap}
+.name{font-weight:700;font-size:19px;color:var(--ink);text-decoration:none}
+nav a{color:var(--ink);text-decoration:none;margin-left:22px;font-weight:600;font-size:15px}
+nav a:hover{color:#4b3fc0}
+.hero{background:var(--navy);color:white;border-radius:24px;margin:36px 0 12px;padding:56px 48px;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(34px,5vw,54px);line-height:1.08;margin:0 0 18px;letter-spacing:-.5px}
+.hero p{max-width:640px;margin:0 0 10px;color:#dde3f4}
+.hero .role{color:var(--green);font-weight:600}
+.waves{position:absolute;right:0;top:0;height:100%;width:38%;opacity:.9;pointer-events:none}
+.hero p,.hero h1{max-width:58%}
+.hero>*:not(.waves):not(.portrait){position:relative}
+section{padding:40px 0 8px}
+h2{font-size:28px;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{background:white;border:1px solid var(--line);border-radius:20px;padding:28px}
+.card h3{margin:0 0 8px;font-size:20px}
+.card p{margin:0 0 12px;color:var(--muted)}
+.tag{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4b3fc0;margin-bottom:10px}
+.project{margin-top:18px;display:grid;grid-template-columns:96px 1fr;gap:24px;align-items:start}
+.project img{width:96px;height:96px;border-radius:22px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-block;padding:11px 18px;border-radius:12px;font-weight:700;font-size:15px;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:white}
+.btn.primary{background:var(--green);border-color:var(--green);color:var(--navy)}
+.btn[aria-disabled=true]{color:#8a92a8;background:#f0f1f5;cursor:default}
+ul.plain{list-style:none;padding:0;margin:0}
+ul.plain li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+ul.plain li:last-child{border-bottom:0}
+ul.plain span{color:var(--muted)}
+.lead{font-size:20px;max-width:760px;margin:0 0 22px}
+.chips{list-style:none;padding:0;margin:20px 0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{background:#ece8ff;color:#3d3296;border-radius:999px;padding:5px 14px;font-size:14px;font-weight:600}
+.found{border-left:6px solid var(--violet);margin-bottom:8px}
+h3.sub{font-size:20px;margin:28px 0 12px}
+ul.works li{display:grid;grid-template-columns:1fr auto;align-items:start}
+ul.works .w{color:var(--ink)}
+footer{color:var(--muted);font-size:14px;padding:40px 0 48px}
+@media (max-width:860px){.waves{display:none}.hero p,.hero h1{max-width:none}}
+@media (max-width:640px){.hero{padding:40px 26px}.project{grid-template-columns:1fr}nav{display:flex;flex-wrap:wrap;gap:4px 16px}nav a{margin:0}}
+.lang{margin-left:26px;padding:4px 10px;border:1px solid var(--line);border-radius:8px;font-size:14px}
+.lang b{color:#4b3fc0}
+.hero.banner{padding:0;background:#fbf3e4;color:var(--ink)}
+.hero.banner .pic{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.hero.banner .htext{padding:26px 40px 34px}
+.hero.banner .htext h1{font-size:clamp(30px,4vw,46px);margin:0 0 10px;max-width:none;color:#1b1d2a}.hero.banner .htext p{max-width:760px;margin:0 0 6px;color:#3a3a46}.hero.banner .htext .role{color:#9a6512;font-weight:600}
+@media (max-width:640px){.hero.banner .htext{padding:20px 22px 26px}}
+.mobile-only{display:none}
+.portrait{position:absolute;left:48px;top:50%;transform:translateY(-50%);width:200px;height:auto;border-radius:22px;border:4px solid rgba(255,255,255,.18);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+ul.works li.grp{display:block;border:0;padding:16px 0 2px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4b3fc0}
+ul.works li.grp:first-child{padding-top:0}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="name" href="./">Olena Chepurna</a>
+<nav aria-label="Sections"><a href="#research">Research</a><a href="#speaking">Talks and pitches</a><a href="#profiles">Profiles</a><a href="#contact">Contact</a><a class="lang" href="../" hreflang="uk" aria-label="Language: UA"><b>EN</b> | UA</a></nav>
+</div></header>
+
+<main class="wrap">
+<section class="hero banner" aria-labelledby="hello" role="region">
+<img class="pic" src="../assets/hero-banner.jpg" alt="Olena Chepurna" width="1280" height="720">
+<div class="htext">
+<h1 id="hello">Olena Chepurna</h1>
+<p class="role">PhD in Mathematics, Candidate of Physical and Mathematical Sciences, MSc in Psychology</p>
+<p>Associate Professor, Department of Artificial Intelligence and Mathematical Modeling, National University “Odesa Law Academy”, Ukraine.</p>
+<p>Over 20 years of university teaching. Collaborating with Palacký University Olomouc (Czech Republic) since 2012.</p>
+</div>
+</section>
+
+<section id="research" aria-labelledby="research-h">
+<h2 id="research-h">Research</h2>
+<p class="lead">Every field has data. I turn it into conclusions and decisions by building statistical and mathematical models for economics, cybersecurity and medicine.</p>
+<div class="grid"><div class="card"><span class="tag">Economics</span><h3>Economic and mathematical modeling</h3><p>How financial instruments drive the energy transition in Ukraine and Central and Eastern Europe. Panel models, indices, scenarios.</p></div><div class="card"><span class="tag">Cybersecurity</span><h3>Risk and decision models</h3><p>Stochastic risk models, game theory and managerial decision support for protecting energy infrastructure, IoT and smart grids.</p></div><div class="card"><span class="tag">Medicine</span><h3>Statistics of clinical data</h3><p>Statistical analysis and predictive models for medical research.</p></div></div>
+<ul class="chips" aria-label="Methods"><li>statistical analysis</li><li>regression and panel models</li><li>predictive models</li><li>stochastic modeling</li><li>risk theory</li><li>game theory</li><li>decision support</li></ul>
+<div class="card found"><span class="tag">Mathematical foundation</span><h3>Differential and information geometry</h3><p>Mappings of Riemannian spaces preserving the Einstein tensor (PhD topic) and their transfer to statistical manifolds. Geometry provides the language for measuring distances between data distributions.</p></div>
+<h3 class="sub">Selected works</h3>
+<div class="card"><ul class="plain works"><li class="grp">IEEE</li><li><span class="w">Horbachenko S., Chepurna O., Kuklinova T., Trofymenko O., Kukharenko S., Kolopeniuk I. Managerial Decision Support for Energy Infrastructure Security Based on Sequential Risk Accumulation. <i>2026 IEEE 7th KhPI Week on Advanced Technology (KhPIWeek)</i>, Kharkiv, 2026, pp. 674–679.</span><a href="https://doi.org/10.1109/KhPIWeek61439.2026.11815500">DOI</a></li><li><span class="w">Horbachenko S., Chepurna O., Kuklinova T. V., Kukharenko S., Cherevko Y., Boiko V., Ovchynnykov M. Analysis and Optimization of Processes for Integrating Smart Grid Objects into the Critical Infrastructure Cyber Protection System. <i>2025 IEEE 6th KhPI Week on Advanced Technology (KhPIWeek)</i>, Kharkiv, 2025, pp. 1–5.</span><a href="https://doi.org/10.1109/KhPIWeek61436.2025.11288406">DOI</a></li><li><span class="w">Degtiareva O., Horbachenko S., Chepurna O., Shyriaieva N., Kuklinova T. An iForest-Based Digitalisation Framework for Energy Infrastructure Cyber Protection. <i>2025 IEEE International Workshop on Technologies for Defense and Security (TechDefense)</i>, Rome, 2025, pp. 79–84.</span><a href="https://doi.org/10.1109/TechDefense67306.2025.11721039">DOI</a></li><li class="grp">CEUR Workshop Proceedings</li><li><span class="w">Sokolov A. V., Chepurna O. Ye., Horbachenko S. A., Trofymenko O. G. Detection of Hidden Data Manipulations Using Statistical Steganalysis for Decision Support. <i>RS-2026: Resilient Systems: Secure Digital Technologies and Critical Infrastructure</i>, Drohobych, 2026. CEUR Workshop Proceedings, Vol. 4225, pp. 1–9.</span><a href="https://ceur-ws.org/Vol-4225/paper1.pdf">PDF</a></li><li class="grp">Information geometry</li><li><span class="w">Cherevko Y., Chepurna O., Kuleshova Y. Information Geometry and Some Diffeomorphisms. <i>Geometry, Integrability and Quantization</i>, 2026, Vol. 33, pp. 41–56.</span><a href="https://doi.org/10.7546/giq-33-2026-41-56">DOI</a></li><li class="grp">Monograph</li><li><span class="w">Mikeš J. et al. (incl. Chepurna O.) <i>Differential Geometry of Special Mappings</i>. 2nd extended ed. Olomouc: Palacký University Olomouc, 2019. 674 p. ISBN 978-80-244-5535-8.</span><a href="https://doi.org/10.5507/prf.19.24455358">DOI</a></li><li class="grp">Economic and mathematical modeling</li><li><span class="w">Chepurna O., Kolopeniuk I. Economic-mathematical and statistical modeling of the impact of financial instruments on transformation processes in the energy sector. <i>Black Sea Economic Studies</i>, 2026, Issue 101, pp. 256–263.</span><a href="https://doi.org/10.32782/bses.101-33">DOI</a></li></ul>
+<div class="btns"><a class="btn" href="https://orcid.org/0000-0002-1432-0799">All publications (45+) on ORCID</a></div>
+</div>
+</section>
+
+<section id="speaking" aria-labelledby="speaking-h">
+<h2 id="speaking-h">Talks, defences, pitches</h2>
+<p class="lead">Mathematics teaches how to build a proof, psychology how to understand the listener. I combine both to help people prepare for the moments when they need to convince: a public talk, a thesis defence, an interview or exam, a pitch to investors.</p>
+<div class="grid"><div class="card"><span class="tag">Content</span><h3>Structure and arguments</h3><p>One main message, verified facts, the limits of the conclusion and a clear request. Short and tailored to the listener.</p></div><div class="card"><span class="tag">Psychology</span><h3>Confidence and contact</h3><p>How to manage nerves, answer a hard question or objection and keep the attention of a group.</p></div><div class="card"><span class="tag">Practice</span><h3>Training for results</h3><p>Short exercises with self-assessment: try, compare with the previous attempt, improve.</p></div></div>
+<div class="card project" id="projects">
+<img src="../assets/pitchlab-180.png" alt="" width="96" height="96">
+<div>
+<span class="tag">Trainer · in Ukrainian</span>
+<h3>PitchLab: communication in cybersecurity</h3>
+<p>How to explain a risk, present research and defend an innovative solution. Five modules: reading, worked example, practice tasks, quiz and a dialogue trainer with self-assessment. Works offline; answers stay only on the user’s device. The course is in Ukrainian.</p>
+<div class="btns">
+<a class="btn primary" href="../pitchlab/">Open the course online</a>
+<span class="btn" aria-disabled="true">Windows · coming soon</span>
+<span class="btn" aria-disabled="true">Android · coming soon</span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="profiles" aria-labelledby="profiles-h">
+<h2 id="profiles-h">Research profiles</h2>
+<div class="card"><ul class="plain">
+<li><a href="https://orcid.org/0000-0002-1432-0799">ORCID</a><span>0000-0002-1432-0799</span></li>
+<li><a href="https://www.scopus.com/authid/detail.uri?authorId=56003933100">Scopus</a><span>Author ID 56003933100</span></li>
+<li><a href="https://www.webofscience.com/wos/author/record/OUI-9476-2025">Web of Science</a><span>ResearcherID OUI-9476-2025</span></li>
+<li><a href="https://www.researchgate.net/profile/Olena-Chepurna-2">ResearchGate</a><span>Olena Chepurna</span></li>
+</ul></div>
+</section>
+
+<section id="contact" aria-labelledby="contact-h">
+<h2 id="contact-h">Contact</h2>
+<div class="card"><p style="margin:0">Work e-mail: <a href="mailto:chepurna@onua.edu.ua">chepurna@onua.edu.ua</a></p></div>
+</section>
+</main>
+
+<footer class="wrap">© 2026 Olena Chepurna. PitchLab content is licensed under CC BY 4.0, code under the MIT License.</footer>
+</body>
+</html>
